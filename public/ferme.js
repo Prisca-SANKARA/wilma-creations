@@ -1,0 +1,2 @@
+// Seulement dans la maquette : le message vient de l'appareil. En ligne, le serveur l'écrit et n'envoie pas ce fichier.
+try{const s=JSON.parse(localStorage.getItem('wilma-espace'))?.site;if(s){if(s.message)document.getElementById('mot').textContent=s.message;if(s.retour){const r=document.getElementById('retour');r.hidden=false;r.textContent='Réouverture prévue le '+new Date(s.retour+'T12:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})}}}catch{}
